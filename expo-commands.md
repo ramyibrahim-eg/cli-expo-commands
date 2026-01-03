@@ -155,6 +155,10 @@ npx expo install --help
 
 ### Validate project setup
 ```bash
+npx expo-doctor
+```
+Alias (same command):
+```bash
 npx expo doctor
 ```
 
@@ -289,6 +293,7 @@ eas submit -p android
 ### Submit latest build (iOS)
 ```bash
 eas submit -p ios
+eas submit --platform ios
 ```
 
 ### Submit with a specific profile
@@ -304,7 +309,28 @@ eas submit --help
 
 ---
 
-## 13) Credentials (Certificates / Keystores)
+## 13) TestFlight CLI (Apple)
+
+> Apple’s TestFlight CLI now ships via npm. Invoke with npx to avoid global installs.
+
+### Show help / verify install
+```bash
+npx testflight --help
+```
+
+### Upload an iOS build to TestFlight (App Store Connect)
+```bash
+npx testflight upload --app-id <bundle-id> --file path/to/app.ipa
+```
+
+### Invite testers (example)
+```bash
+npx testflight add-tester --email user@example.com --group "Internal Testers"
+```
+
+---
+
+## 14) Credentials (Certificates / Keystores)
 
 ### Manage credentials
 ```bash
@@ -328,7 +354,7 @@ eas credentials --help
 
 ---
 
-## 14) Updates (EAS Update)
+## 15) Updates (EAS Update)
 
 ### Configure updates (if not already)
 ```bash
@@ -353,7 +379,7 @@ eas branch --help
 
 ---
 
-## 15) PowerShell & Git Safe Directory (Windows)
+## 16) PowerShell & Git Safe Directory (Windows)
 
 ### Allow scripts in current session (temporary)
 ```powershell
